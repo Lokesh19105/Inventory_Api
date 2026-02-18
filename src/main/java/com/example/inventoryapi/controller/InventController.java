@@ -5,7 +5,7 @@ import java.util.List;
 
 import com.example.inventoryapi.model.Invent;
 import com.example.inventoryapi.repository.InventRepository;
-
+//the request mapping is the path of the proj created
 @RestController
 @RequestMapping("/api/products")
 
